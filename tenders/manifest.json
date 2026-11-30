@@ -1,23 +1,23 @@
 {
- "built_for": "2026-11-29",
+ "built_for": "2026-11-30",
  "categories": {
-  "Goods": 262,
-  "Services": 1024,
-  "Works": 376
+  "Goods": 269,
+  "Services": 1058,
+  "Works": 387
  },
- "closing_this_week": 809,
- "fresh_open": 2122,
- "open_tenders": 2182,
+ "closing_this_week": 818,
+ "fresh_open": 1384,
+ "open_tenders": 2260,
  "provinces": {
-  "Eastern Cape": 45,
+  "Eastern Cape": 49,
   "Free State": 28,
   "Gauteng": 60,
-  "KwaZulu-Natal": 71,
+  "KwaZulu-Natal": 73,
   "Limpopo": 42,
   "Mpumalanga": 21,
   "North West": 21,
-  "Northern Cape": 27,
+  "Northern Cape": 28,
   "Western Cape": 65
  },
- "tender_pages": 2182
+ "tender_pages": 2260
 }
