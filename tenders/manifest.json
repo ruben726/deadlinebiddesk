@@ -1,13 +1,13 @@
 {
- "built_for": "2026-12-05",
+ "built_for": "2026-12-06",
  "categories": {
-  "Goods": 240,
-  "Services": 904,
-  "Works": 331
+  "Goods": 243,
+  "Services": 912,
+  "Works": 336
  },
- "closing_this_week": 832,
- "fresh_open": 1154,
- "open_tenders": 2003,
+ "closing_this_week": 824,
+ "fresh_open": 1985,
+ "open_tenders": 2027,
  "provinces": {
   "Eastern Cape": 46,
   "Free State": 19,
@@ -19,5 +19,5 @@
   "Northern Cape": 29,
   "Western Cape": 48
  },
- "tender_pages": 2003
+ "tender_pages": 2027
 }
